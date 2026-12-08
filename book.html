@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Visit & Book — Silhouette Hair Design · Melbourne, FL</title>
+    <meta name="description" content="Visit Silhouette Hair Design at 1590 Highland Ave, Melbourne, FL 32935, call (321) 242-2594, or request an appointment online." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="ribbon">Homepage concept for Silhouette Hair Design &nbsp;·&nbsp; <strong>Built free by J&amp;O Studio</strong> &nbsp;·&nbsp; This is what your own site could look like</div>
+
+    <header class="site">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="Silhouette Hair Design — home">
+          <span class="mark" aria-hidden="true">S</span>
+          <span>
+            <span class="name">Silhouette</span>
+            <span class="sub">Hair Design · Melbourne, FL</span>
+          </span>
+        </a>
+        <nav class="main" aria-label="Main">
+          <details class="menu">
+            <summary class="menu-btn">Menu <span class="caret" aria-hidden="true">▾</span></summary>
+            <div class="menu-list">
+              <a href="index.html">Home</a>
+              <a href="services.html">Services</a>
+              <a href="gallery.html">Gallery</a>
+              <a href="about.html">About</a>
+              <a href="book.html" aria-current="page">Book <span class="here">You are here</span></a>
+            </div>
+          </details>
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="about.html">About</a>
+          <a href="book.html" aria-current="page">Book</a>
+          <a class="btn btn-accent small" href="book.html">Book Appointment</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="pageband">
+        <div class="wrap">
+          <div class="kick">Visit &amp; Book</div>
+          <h1>Melbourne, Florida — on the Space Coast.</h1>
+          <p>Find us at 1590 Highland Ave, or send a booking request below and we’ll confirm your time — no phone tag.</p>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="wrap">
+          <div class="visit-grid">
+            <div class="card">
+              <h3>Hours &amp; Visit</h3>
+              <p class="addr"><strong>Silhouette Hair Design</strong><br />1590 Highland Ave<br />Melbourne, FL 32935</p>
+              <p class="addr">Call <a href="tel:+13212422594">(321) 242-2594</a></p>
+              <table class="hours" aria-label="Salon hours">
+                <tr><td>Tuesday – Friday</td><td>9:00 AM – 6:00 PM</td></tr>
+                <tr><td>Saturday</td><td>9:00 AM – 4:00 PM</td></tr>
+                <tr><td>Sunday – Monday</td><td>Closed</td></tr>
+              </table>
+              <p class="note">Hours shown as a layout placeholder — set to Silhouette’s exact hours at launch. Located in Melbourne, FL, serving the Space Coast.</p>
+              <div class="btn-row">
+                <a class="btn btn-ghost" href="https://www.google.com/maps/search/Silhouette+Hair+Design+Melbourne+FL" target="_blank" rel="noopener">Get Directions ↗</a>
+                <a class="btn btn-ghost" href="https://www.instagram.com/silhouettehairdesigninc" target="_blank" rel="noopener">@silhouettehairdesigninc ↗</a>
+              </div>
+            </div>
+
+            <div class="card" id="book">
+              <h3>Request an Appointment</h3>
+              <form id="bookForm" novalidate>
+                <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" placeholder="First and last name" autocomplete="name" required /></div>
+                <div class="field"><label for="f-service">Service</label>
+                  <select id="f-service" name="service" required>
+                    <option value="">Choose a service…</option>
+                    <option>Signature Haircut &amp; Style</option><option>Blowout &amp; Style</option>
+                    <option>Balayage / Lived-In Color</option><option>Full Highlights</option>
+                    <option>Partial Highlights</option><option>Single-Process Color</option>
+                    <option>Gloss / Toner Refresh</option><option>Updo &amp; Occasion Styling</option>
+                    <option>Not sure — consultation first</option>
+                  </select></div>
+                <div class="field"><label for="f-when">Preferred day / time</label><input id="f-when" name="when" type="text" placeholder="e.g. Saturday morning, or next week" /></div>
+                <div class="field"><label for="f-notes">Anything we should know? <span style="color:var(--muted);font-weight:400">(optional)</span></label><textarea id="f-notes" name="notes" placeholder="Hair history, inspiration photos, inspo links…"></textarea></div>
+                <button class="btn btn-accent" type="submit" style="width:100%">Send Request →</button>
+                <div class="form-msg" id="formMsg" role="status"></div>
+                <p class="note" style="margin-top:10px">Demo form for layout only — on the live site this connects to Silhouette’s real booking / inbox so no request is ever missed.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOW BOOKING WORKS -->
+      <section class="block" style="padding-top: 0;">
+        <div class="wrap">
+          <div class="sec-head">
+            <div class="kick">How Booking Works</div>
+            <h2>From Instagram to in the chair — in three steps.</h2>
+          </div>
+          <div class="steps">
+            <div class="step"><div class="num">01</div><h3>Pick your service</h3><p>Full menu with starting prices right on this site — no DM needed just to find out what things cost.</p></div>
+            <div class="step"><div class="num">02</div><h3>Request your time</h3><p>Send the request on the booking page (or tap through to Instagram) and get a confirmation back — no phone tag.</p></div>
+            <div class="step"><div class="num">03</div><h3>Show up &amp; relax</h3><p>Consultation, service, and a finish you can recreate at home — plus how to book your next visit before you leave.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="final">
+        <div class="wrap">
+          <h2>Like what you see, Silhouette?</h2>
+          <p>This homepage was built for you, free — no cost and no pressure. If you love it, J&amp;O Studio can put it live with your real menu, photos, and booking.</p>
+          <div class="cta-row">
+            <a class="btn btn-accent" href="book.html">Book on This Concept</a>
+            <a class="btn btn-ghost" href="https://www.instagram.com/silhouettehairdesigninc" target="_blank" rel="noopener">Back to Instagram ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <div>
+          <span class="f-brand">Silhouette Hair Design</span><br />
+          <span class="f-meta">1590 Highland Ave, Melbourne, FL 32935 · <a href="tel:+13212422594">(321) 242-2594</a> · <a href="https://www.instagram.com/silhouettehairdesigninc" target="_blank" rel="noopener">@silhouettehairdesigninc</a></span>
+          <p class="f-meta">Homepage concept created by <strong>J&amp;O Studio</strong> for Silhouette Hair Design, Melbourne, FL (@silhouettehairdesigninc). Services, pricing, and hours are layout placeholders and would be replaced with the salon’s exact details before launch. Stock salon photography used for the concept; live site would feature Silhouette’s own work.</p>
+        </div>
+        <span class="f-meta">Demo website concept built by J&amp;O Studio</span>
+      </div>
+    </footer>
+
+    <div class="bookbar">
+      <a class="btn btn-accent" href="book.html">Book an Appointment</a>
+    </div>
+    <script>
+      // Booking form — demo: builds an Instagram-ready summary, no fake submission
+      document.getElementById('bookForm').addEventListener('submit', function(e){
+        e.preventDefault();
+        var name = document.getElementById('f-name').value.trim();
+        var svc = document.getElementById('f-service').value;
+        var when = document.getElementById('f-when').value.trim();
+        var msg = document.getElementById('formMsg');
+        if (!name || !svc){ msg.textContent = 'Please add your name and choose a service so the salon knows what to book you for.'; msg.classList.add('show'); return; }
+        msg.innerHTML = 'Thanks, ' + name.replace(/</g,'&lt;') + ' — on the live site this request for <strong>' + svc.replace(/</g,'&lt;') + '</strong>' + (when ? ' (' + when.replace(/</g,'&lt;') + ')' : '') + ' would go straight to Silhouette’s booking inbox. For this demo, message <a href="https://www.instagram.com/silhouettehairdesigninc" target="_blank" rel="noopener">@silhouettehairdesigninc</a> on Instagram to book for real.';
+        msg.classList.add('show');
+        msg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+    </script>
+  </body>
+</html>

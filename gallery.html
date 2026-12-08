@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Gallery — Silhouette Hair Design · Melbourne, FL</title>
+    <meta name="description" content="The work at Silhouette Hair Design, Melbourne, FL — balayage, blowouts, cuts and styling from the salon floor." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="ribbon">Homepage concept for Silhouette Hair Design &nbsp;·&nbsp; <strong>Built free by J&amp;O Studio</strong> &nbsp;·&nbsp; This is what your own site could look like</div>
+
+    <header class="site">
+      <div class="wrap bar">
+        <a class="brand" href="index.html" aria-label="Silhouette Hair Design — home">
+          <span class="mark" aria-hidden="true">S</span>
+          <span>
+            <span class="name">Silhouette</span>
+            <span class="sub">Hair Design · Melbourne, FL</span>
+          </span>
+        </a>
+        <nav class="main" aria-label="Main">
+          <details class="menu">
+            <summary class="menu-btn">Menu <span class="caret" aria-hidden="true">▾</span></summary>
+            <div class="menu-list">
+              <a href="index.html">Home</a>
+              <a href="services.html">Services</a>
+              <a href="gallery.html" aria-current="page">Gallery <span class="here">You are here</span></a>
+              <a href="about.html">About</a>
+              <a href="book.html">Book</a>
+            </div>
+          </details>
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="gallery.html" aria-current="page">Gallery</a>
+          <a href="about.html">About</a>
+          <a href="book.html">Book</a>
+          <a class="btn btn-accent small" href="book.html">Book Appointment</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="pageband">
+        <div class="wrap">
+          <div class="kick">Gallery</div>
+          <h1>Your photos. Your name on every single one.</h1>
+          <p>Tap any photo to enlarge. On the live site, this gallery pulls straight from your Instagram — so it’s always your latest work.</p>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="wrap">
+          <div class="gallery-grid">
+            <figure data-full="images/gallery-balayage.jpg" tabindex="0" role="button" aria-label="Enlarge balayage photo"><img src="images/gallery-balayage.jpg" alt="Long wavy blonde balayage with soft dimensional color" loading="lazy" /><figcaption>Balayage</figcaption></figure>
+            <figure data-full="images/gallery-blowout.jpg" tabindex="0" role="button" aria-label="Enlarge blowout photo"><img src="images/gallery-blowout.jpg" alt="Client smiling during a blowout styling appointment" loading="lazy" /><figcaption>Blowout</figcaption></figure>
+            <figure data-full="images/gallery-styling.jpg" tabindex="0" role="button" aria-label="Enlarge styling photo"><img src="images/gallery-styling.jpg" alt="Stylist finishing a client’s long brown hair in the salon" loading="lazy" /><figcaption>Cut &amp; Style</figcaption></figure>
+            <figure data-full="images/hero-salon.jpg" tabindex="0" role="button" aria-label="Enlarge salon interior photo"><img src="images/hero-salon.jpg" alt="Salon interior with styling stations and arched mirrors" loading="lazy" /><figcaption>The Salon</figcaption></figure>
+          </div>
+          <p class="note">See the newest work first on Instagram: <a href="https://www.instagram.com/silhouettehairdesigninc" target="_blank" rel="noopener">@silhouettehairdesigninc</a>.</p>
+        </div>
+      </section>
+
+      <section class="final">
+        <div class="wrap">
+          <h2>Like what you see, Silhouette?</h2>
+          <p>This homepage was built for you, free — no cost and no pressure. If you love it, J&amp;O Studio can put it live with your real menu, photos, and booking.</p>
+          <div class="cta-row">
+            <a class="btn btn-accent" href="book.html">Book on This Concept</a>
+            <a class="btn btn-ghost" href="https://www.instagram.com/silhouettehairdesigninc" target="_blank" rel="noopener">Back to Instagram ↗</a>
+          </div>
+        </div>
+      </section>
+
+    <dialog id="lightbox" aria-label="Enlarged gallery photo"><div class="lb-wrap"><img id="lbImg" alt="" /><button id="lbClose" aria-label="Close">✕</button></div></dialog>
+    </main>
+
+    <footer class="site">
+      <div class="wrap">
+        <div>
+          <span class="f-brand">Silhouette Hair Design</span><br />
+          <span class="f-meta">1590 Highland Ave, Melbourne, FL 32935 · <a href="tel:+13212422594">(321) 242-2594</a> · <a href="https://www.instagram.com/silhouettehairdesigninc" target="_blank" rel="noopener">@silhouettehairdesigninc</a></span>
+          <p class="f-meta">Homepage concept created by <strong>J&amp;O Studio</strong> for Silhouette Hair Design, Melbourne, FL (@silhouettehairdesigninc). Services, pricing, and hours are layout placeholders and would be replaced with the salon’s exact details before launch. Stock salon photography used for the concept; live site would feature Silhouette’s own work.</p>
+        </div>
+        <span class="f-meta">Demo website concept built by J&amp;O Studio</span>
+      </div>
+    </footer>
+
+    <div class="bookbar">
+      <a class="btn btn-accent" href="book.html">Book an Appointment</a>
+    </div>
+    <script>
+      // Gallery lightbox
+      var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg');
+      document.querySelectorAll('.gallery-grid figure').forEach(function(fig){
+        function open(){ lbImg.src = fig.getAttribute('data-full'); lbImg.alt = fig.querySelector('img').alt; if (typeof lb.showModal === 'function') lb.showModal(); }
+        fig.addEventListener('click', open);
+        fig.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); open(); } });
+      });
+      document.getElementById('lbClose').addEventListener('click', function(){ lb.close(); });
+      lb.addEventListener('click', function(e){ if (e.target === lb) lb.close(); });
+    </script>
+  </body>
+</html>
